@@ -1,0 +1,28 @@
+Number,Name,Type of climbing,Location,Zone,Price/1/adult,Transport,Station,"Distance(
+to Notre-Dame/km)"
+1,Arkose Chevaleret,bloc,75013,Paris,18,metro6,Chevaleret,4
+2,Arkose Nation,bloc,75020,Paris,18,metro6/RER-A,Nation,6
+3,Arkose Strasbourg-Saint-Denis,bloc,75010,Paris,18,metro8/9,Bonne nouvelle,3
+4,Arkose Didot,bloc,75014,Paris,18,T3a,Didot,6
+5,Arkose Monmartre,bloc,75018,Paris,18,metro2/13,Place de Clichy,7
+6,Arkose Montreuil,bloc,93100,Suburb,18,metro1,Saint-Mandé,9
+7,Arkose Pont de Sèvres,bloc,92100,Suburb,18,metro9,Pont de Sèvres,12
+8,Arkose Saint Denis,bloc,93200,Suburb,18,metro13,Saint-Denis-Porte de Paris,12
+9,Arkose Nanterre Arboretum,bloc,92000,Suburb,18,RER-A,Nanterre-Université,17
+10,Arkose Issy-les-Moulineaux,mix,92130,Suburb,18,metro12/RER-C,Issy,11
+11,Arkose Pantin,mix,93500,Suburb,18,metro7/RER-E,Pantin,16
+12,Climbing District Bastille,bloc,75012,Paris,18,metro1,Gare de Lyon,4
+13,Climbing District Saint-Lazare,rope,75008,Paris,18,metro14,Saint-Lazare,7
+14,Climbing District Sèvres-Lecourbe,rope,75015,Paris,18,metro10,Ségur,5
+15,Climbing District Batignolles,bloc,75017,Paris,18,metro14,Pont Cardinet,8
+16,Climbing District Buttes-Chaumont,bloc,75019,Paris,18,metro2/5,Jaurès,5
+17,Climbing District Pont de Neuilly,bloc,92200,Suburb,18,metro1,Pont de Neuilly,10
+18,Climb Up Porte d'Italie,mix,75013,Paris,18,metro7,Porte d'Italie,5
+19,Climb Up Aubervilliers,mix,93300,Suburb,18,metro12,Aimé Césaire,17
+20,Blocbuster Courbevoie,bloc,92400,Suburb,18,RER-L,Bécon Les Bruyères,11
+21,Blocbuster La Défense,bloc,92400,Suburb,18,metro1/RER-A,La Défense,10
+22,Antrebloc,mix,94800,Suburb,16,metro7,Léo Lagrange,9
+23,Le Triangle,bloc,75012,Paris,19,metro14,Cour Saint-Émilion,5
+24,Karma La Villette,mix,75019,Paris,18,metro7,Corentin Cariou,16
+25,Vertical World,rope,75014,Paris,16,metro4,Monparnasse,4
+26,Vertical'Art Rungis,bloc,94150,Suburb,18,RER-C,Rungis-La Fraternelle,15
